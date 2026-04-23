@@ -1,0 +1,55 @@
+<html>
+<head>
+<style>
+h1 {
+    color: black;
+    text-align: center;
+    font-family: Arial;
+    border: black;
+}
+
+h2 {
+    color: Sky blue;
+    font-family: Forte;
+}
+
+p {
+    font-family: comic sans;
+    font-size: 20px;
+}
+
+img {
+    border: blue;
+}
+
+table {
+    width: 100%;
+    border: green;
+}
+</style>
+</head>
+
+<body bgcolor="white">
+
+<h1> Lal Bahadur Shastri - Tribute Page</h1>
+
+<Navigation Bar>
+<table border="5">
+<tr>
+    <td align="center"><h2><a href="https://www.pmindia.gov.in/en/former_pm/shri-lal-bahadur-shastri/">Carrier</a></h2></td>
+    <td align="center"><h2><a href="https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri">Information</a></h2></td>
+    <td align="center"><h2><a href="https://www.theindianwire.com/politics/achievements-lal-bahadur-shastri-india-pm-69931/">Achivement</a></h2></td>
+</tr>
+</table>
+
+<h2>About Lal Bahadur Shastri </h2>
+<p>Lal Bahadur Shastri was the second Prime Minister of India, known for his simplicity, honesty, and strong leadership. Born on 2 October 1904 in Uttar Pradesh, he actively participated in India’s freedom struggle and was imprisoned several times by the British. He became Prime Minister in 1964 after Jawaharlal Nehru and led the country during the 1965 war with Pakistan. He gave the famous slogan “Jai Jawan, Jai Kisan” to encourage soldiers and farmers. Shastri passed away on 11 January 1966 in Tashkent and is remembered as a humble and dedicated leader. </p>
+
+<h2>Image</h2>
+<img src="C:\Users\Aman Mohammad\Downloads\a.jpeg"height="200"width="200">
+
+<h2>Inspiration</h2>
+<p>Lal Bahadur Shastri is an inspiration because he showed that true leadership comes from honesty, simplicity, and dedication to the nation. Despite coming from a humble background, he rose to become Prime Minister through hard work and strong values. His slogan “Jai Jawan, Jai Kisan” reflects his respect for both soldiers and farmers, reminding us of their importance. His life teaches us to stay humble, serve selflessly, and remain committed to our duties even in difficult times.</p>
+
+</body>
+</html>
